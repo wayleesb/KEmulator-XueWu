@@ -1,0 +1,17 @@
+{
+  "core_classes": 457,
+  "third_party_classes": 1187,
+  "jar_resources": 6,
+  "jar_entries_match": true,
+  "dependency_bytes_match": true,
+  "resource_bytes_match": true,
+  "launcher_resource_count": 11,
+  "launcher_resources_match": true,
+  "jni_export_count": 8,
+  "jni_exports_match": true,
+  "native_win32": true,
+  "clean_build_independent": true,
+  "clean_jar_reproducible": true,
+  "reference_core_files_unchanged": true,
+  "passed": true
+}

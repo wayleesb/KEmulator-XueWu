@@ -1,0 +1,1782 @@
+{
+  "amrdecoder.dll": {
+    "size": 155648,
+    "sha256": "6ebd56944a7c7fb31291149c847657a35d4c7897f4bc9927c3ca76e8421e62f0"
+  },
+  "emulator.dll": {
+    "size": 77824,
+    "sha256": "b2f69b36a3403753fe8b0e4c1777bc6e74a4f69f36a322e0a024e1989b78c9d3"
+  },
+  "jinput-dx8.dll": {
+    "size": 13824,
+    "sha256": "07e1c3b495490776df0e58f18da60e26791abbe83f6b62680db34768f9796407"
+  },
+  "KEmulator.exe": {
+    "size": 86016,
+    "sha256": "4fa037bcb1a59a68d1d56f6e313712d8b1dc04792ba7e908486f2129851525ca"
+  },
+  "KEmulator.jar": {
+    "size": 2163103,
+    "sha256": "cc967e745a0a7af49cdf7516b28943357ac388f8136079e9b14803036b51767d"
+  },
+  "log.txt": {
+    "size": 7847,
+    "sha256": "9ae74ce25977a5b4c50de1fcda3667e55fe71e2e9f96c5dd7479109af3863b32"
+  },
+  "lwjgl.dll": {
+    "size": 212992,
+    "sha256": "a2f16e734eb60b3ba07af7168c5d63db6b8b553618dda8f9a3c3377ad947b1c8"
+  },
+  "ma3smwemu.dll": {
+    "size": 724992,
+    "sha256": "fe23024433abc95e0d94c9df6ec95f093447d30ec47150f3042259b261c779a5"
+  },
+  "mmfplayer.dll": {
+    "size": 49152,
+    "sha256": "362bbd12ccdab2052d8810a29baf62eb27dac57d4314073223f68e06cd704e8e"
+  },
+  "property.txt": {
+    "size": 1297,
+    "sha256": "9cd93dee5d5e6891e1a8b9dfee0794466932ef417923e92db612244b3da7e17f"
+  },
+  "swt-gdip-win32-3346.dll": {
+    "size": 77824,
+    "sha256": "db79db4bca8ae81963f8cd8b1d8a72cecd1e976c205401826bb88c3edacf06b7"
+  },
+  "swt-opengl-0500.dll": {
+    "size": 98304,
+    "sha256": "b331ff3d1758a7184a8121c3486ceecb998a50db3fa4404e8523283b86b77b57"
+  },
+  "swt-wgl-win32-3346.dll": {
+    "size": 40960,
+    "sha256": "cabbef4637a60394836effd955900585604851d23ae5707320490d0b4d9a41c5"
+  },
+  "swt-win32-3346.dll": {
+    "size": 307200,
+    "sha256": "3c5a0adc91d1cd1614914ec03d3774ae0bec3b6fc298b9e7293f6fe18ec3f53f"
+  },
+  "language/chinese.txt": {
+    "size": 10466,
+    "sha256": "c5f8a4a945a965fdf83c37173b200fc1b45d0ed98f555b592f34ce1a5bc724c2"
+  },
+  "language/default.txt": {
+    "size": 10273,
+    "sha256": "94c75ca24b47b1d28a4abaf05a570dd6bdf0f0346732a9ce3cdefdfaa2ed9a80"
+  },
+  "language/english.txt": {
+    "size": 10273,
+    "sha256": "94c75ca24b47b1d28a4abaf05a570dd6bdf0f0346732a9ce3cdefdfaa2ed9a80"
+  },
+  "language/russian.txt": {
+    "size": 11954,
+    "sha256": "d396c129c97baae2aee0a97ffe2764a54a0b406df937f11a65102da3320cf658"
+  },
+  "libs/jsr75.jar": {
+    "size": 9278,
+    "sha256": "3a79e6a6b6ab1c06e13421531e2ab9ead2a39fbd4618d1addfa7e45494fce1e9"
+  },
+  "libs/jsr82.jar": {
+    "size": 12521,
+    "sha256": "74d6ae26648be3bc412c9c31aaf5c315241ad6b814cf2e544eb264c3c562b855"
+  },
+  "libs/third-party.jar": {
+    "size": 49114,
+    "sha256": "5fcaf07d406f253b1d11dfdd87eb28efe37f75c3846a9cb15c451789ebef6675"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1.idx": {
+    "size": 36,
+    "sha256": "bf9a0f3651507c895349ad55b8be6be10fca273a2f4a7e8a228c9493acc6bbd1"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_1.rms": {
+    "size": 346,
+    "sha256": "3619215766c4e010477c9f924cb4b97fd6740dd7249eaf8e947d3dae35f53b51"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_2.rms": {
+    "size": 106,
+    "sha256": "d871315d04798af14edff3d5ea764e3cadf9572216ad1c4b6564c49a7246e26a"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_3.rms": {
+    "size": 216,
+    "sha256": "6193c45c69c3d4ec070c598793ab80730c1f17d4bcee7a97911daf5b4cc48424"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_4.rms": {
+    "size": 83,
+    "sha256": "6f5bc7a5ea389994cfd19b340b2d767c2e77b015c91bf42a1dbbf3c32f285b31"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_5.rms": {
+    "size": 256,
+    "sha256": "be97c77d4371716a6e491a34cb9914cee35bdaf10d14b42cf99f701991341d7e"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_6.rms": {
+    "size": 267,
+    "sha256": "1ef8bba1d071b55130a14450cf4052a7774baa53ea29510c27e24b0d36af5c28"
+  },
+  "rms/SonyEricssonW900i_240x320/.b1/b1_7.rms": {
+    "size": 199,
+    "sha256": "39dedc3958c0c43f6ca84f2730d041ee45443cb43f2097114370245450d92085"
+  },
+  "rms/SonyEricssonW900i_240x320/.chibi1/chibi1.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonW900i_240x320/.chibi1/chibi1_1.rms": {
+    "size": 3,
+    "sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+  },
+  "rms/SonyEricssonW900i_240x320/.CustomLevels/CustomLevels.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonW900i_240x320/.CustomLevels/CustomLevels_1.rms": {
+    "size": 1,
+    "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  "rms/SonyEricssonW900i_240x320/.h1/h1.idx": {
+    "size": 24,
+    "sha256": "31494fcbc9b2df64dccfdc141992c7a05cf90d0d40dd162f363d68d460f54a62"
+  },
+  "rms/SonyEricssonW900i_240x320/.h1/h1_1.rms": {
+    "size": 271,
+    "sha256": "2a16eeeeb9099c6538a1ff939ca194d7b9db294acc639ee206217575ec77cbbf"
+  },
+  "rms/SonyEricssonW900i_240x320/.h1/h1_2.rms": {
+    "size": 245,
+    "sha256": "706cdd04ba106f92ea2c49c44e3c14230f6e0a2f4023ab5c7779f48f7c834e7d"
+  },
+  "rms/SonyEricssonW900i_240x320/.h1/h1_3.rms": {
+    "size": 240,
+    "sha256": "2e208ff0520ac8abf3402403bdebb204bb6d2e8e97082e892c3c527364c1277a"
+  },
+  "rms/SonyEricssonW900i_240x320/.h1/h1_4.rms": {
+    "size": 478,
+    "sha256": "5bca88aa681a46208de95d831523a41e8fac24b4c9c63591dc601704ec5ab4aa"
+  },
+  "rms/SonyEricssonW900i_240x320/.OpenedLevels/OpenedLevels.idx": {
+    "size": 20,
+    "sha256": "c9cf5860ecd466e357b761e0b1b7226b72e49c6b5a8f043df360c102b652d785"
+  },
+  "rms/SonyEricssonW900i_240x320/.OpenedLevels/OpenedLevels_1.rms": {
+    "size": 1,
+    "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  "rms/SonyEricssonW900i_240x320/.OpenedLevels/OpenedLevels_2.rms": {
+    "size": 1,
+    "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  "rms/SonyEricssonW900i_240x320/.OpenedLevels/OpenedLevels_3.rms": {
+    "size": 1,
+    "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+  },
+  "rms/SonyEricssonW900i_240x320/.r/r.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonW900i_240x320/.r/r_1.rms": {
+    "size": 8956,
+    "sha256": "3fcd9620ad1e5c1e81ea7fa1c7c21c630272d42ec073614ee74106343e60a5bc"
+  },
+  "rms/SonyEricssonW900i_240x320/.s/s.idx": {
+    "size": 12,
+    "sha256": "7b4893a51d9711358c6b04972683d98c40564986c04d80ae0b095c258846e52b"
+  },
+  "rms/SonyEricssonW900i_240x320/.s/s_17.rms": {
+    "size": 458,
+    "sha256": "5fe687fef8229695b1d7edc688cf23e887b7f280e957cdedb0706427c3d011a1"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores.idx": {
+    "size": 48,
+    "sha256": "b5c9b47d1b4c73381148996586ebaf5ca5fc87c4cc017f8d37cfb45cdd2dad90"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_1.rms": {
+    "size": 16,
+    "sha256": "1327c9cd4c1171d5a88703c434e355948aa84bba47443e685134f1202216365d"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_10.rms": {
+    "size": 10,
+    "sha256": "ec8281de5553a9fcc08480fcbcf30139abec38440db82cb02fa0788155f89217"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_2.rms": {
+    "size": 14,
+    "sha256": "724dd9872df345f1b528e2fda15f443db826ff0789cd6488fc36d8604cb2fa6a"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_3.rms": {
+    "size": 12,
+    "sha256": "9b1a4fdaaea3cb7d2cb1ac67951f0cc26329499169de03d07372f278ea4498bf"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_4.rms": {
+    "size": 11,
+    "sha256": "939ad95c203562d9c3394dc787aec941f4dcb98916426867bc7242fdc083c256"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_5.rms": {
+    "size": 14,
+    "sha256": "e4e72c12c38696abf4585b4da361f0ec501c249e4179ce80a991c3943d649e6c"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_6.rms": {
+    "size": 12,
+    "sha256": "3e3d7652bc13082c4bc42b8c568b6140b217751fc987c9912f8788d492480a82"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_7.rms": {
+    "size": 11,
+    "sha256": "566ea1f87d45c8089cd83553758b740649f30407dc8325a492fa11fe3f0e7258"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_8.rms": {
+    "size": 11,
+    "sha256": "15a362202b28568d5ac0778ea7f3bc3c726e1a299050b4f2d2ac52d2d32a8102"
+  },
+  "rms/SonyEricssonW900i_240x320/.Scores/Scores_9.rms": {
+    "size": 12,
+    "sha256": "300bbdc25b165cb50880d1a38f51ffa5c4a3a663da05679823c05993796f3cea"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp.idx": {
+    "size": 44,
+    "sha256": "717159032de659de155f3ae55942275e806d04cc2a935a0b2d6e7edd8e4f48bf"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_1.rms": {
+    "size": 349,
+    "sha256": "a99d2fc0b6b9fcc91feafa8e7f46efd7f2c6b9f91d130e02015c90aa1b74a64a"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_2.rms": {
+    "size": 172,
+    "sha256": "166a489a868aef606421494b207e09aa1459010fe2ed0dc8d1f9a6e0ac3cc8bd"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_3.rms": {
+    "size": 233,
+    "sha256": "13afde89cdedc60790355a99ea1f3a6818a7f30d5f37217eb29fa9466770d81b"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_4.rms": {
+    "size": 163,
+    "sha256": "9309dde6addf74b33b5cdee0827dcb053532370209c1d98225db1155ac055202"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_5.rms": {
+    "size": 146,
+    "sha256": "73e9175e1f5b1c23fbc109768a672c79a3fe765114bc282c2ee7ed7c75ebfa37"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_6.rms": {
+    "size": 159,
+    "sha256": "e6d486d90e1f76069dd3caacc464a182b572abf676a544596a4b5ccda579f05a"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_7.rms": {
+    "size": 273,
+    "sha256": "d072bc4d5901044df3a97eefa5e58c9bcff84283eea003e52292741f7112d818"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_8.rms": {
+    "size": 183,
+    "sha256": "a2c974f0689aa01e0956d5914bfebb9eb03ef8c9147661ba4220ced528e847d6"
+  },
+  "rms/SonyEricssonW900i_240x320/.sp/sp_9.rms": {
+    "size": 389,
+    "sha256": "c063ed9550daaa192f90436936084f374089ca7b57f9356dfbda302c48112768"
+  },
+  "rms/SonyEricssonK800_360x640/.PlatinumSudoku2/PlatinumSudoku2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_360x640/.PlatinumSudoku2/PlatinumSudoku2_1.rms": {
+    "size": 1736,
+    "sha256": "717e1d99cb21a5bc6b61015c02c48412ca1f0d7a296c518ee86f596c334fa790"
+  },
+  "rms/SonyEricssonK800_240x480/.PlatinumSudoku2/PlatinumSudoku2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x480/.PlatinumSudoku2/PlatinumSudoku2_1.rms": {
+    "size": 1736,
+    "sha256": "717e1d99cb21a5bc6b61015c02c48412ca1f0d7a296c518ee86f596c334fa790"
+  },
+  "rms/SonyEricssonK800_240x460/.PlatinumSudoku2/PlatinumSudoku2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x460/.PlatinumSudoku2/PlatinumSudoku2_1.rms": {
+    "size": 1736,
+    "sha256": "717e1d99cb21a5bc6b61015c02c48412ca1f0d7a296c518ee86f596c334fa790"
+  },
+  "rms/SonyEricssonK800_240x450/.PlatinumSudoku2/PlatinumSudoku2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x450/.PlatinumSudoku2/PlatinumSudoku2_1.rms": {
+    "size": 1736,
+    "sha256": "717e1d99cb21a5bc6b61015c02c48412ca1f0d7a296c518ee86f596c334fa790"
+  },
+  "rms/SonyEricssonK800_240x440/.PlatinumSudoku2/PlatinumSudoku2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x440/.PlatinumSudoku2/PlatinumSudoku2_1.rms": {
+    "size": 1736,
+    "sha256": "717e1d99cb21a5bc6b61015c02c48412ca1f0d7a296c518ee86f596c334fa790"
+  },
+  "rms/SonyEricssonK800_240x320/.0/0.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.0/0_1.rms": {
+    "size": 1441,
+    "sha256": "4dde96cf1490d5353d494331bf1fb0a59447fa689b1e7102275617b353870134"
+  },
+  "rms/SonyEricssonK800_240x320/.1/1.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.1/1_1.rms": {
+    "size": 11,
+    "sha256": "1a5f597dad1088c8ae4b96886032ee7ad6136e22ea84126de9897bf9d04e2e8a"
+  },
+  "rms/SonyEricssonK800_240x320/.100/100.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.100/100_1.rms": {
+    "size": 52,
+    "sha256": "8091c54d6ccc7f95cca11ca7cf2563545144be0e739e2fb69c65872cc88d8dec"
+  },
+  "rms/SonyEricssonK800_240x320/.101/101.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.101/101_1.rms": {
+    "size": 52,
+    "sha256": "7955cb2de90dd9efc6df9fdbf5f5d10c114f4135a9a6b52db1003be749e32f7a"
+  },
+  "rms/SonyEricssonK800_240x320/.102/102.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.102/102_1.rms": {
+    "size": 52,
+    "sha256": "7955cb2de90dd9efc6df9fdbf5f5d10c114f4135a9a6b52db1003be749e32f7a"
+  },
+  "rms/SonyEricssonK800_240x320/.20/20.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.20/20_1.rms": {
+    "size": 26,
+    "sha256": "659d36ca563ba4622daabb36a71dafaf6060cdcbf89bb12e75426198496d272c"
+  },
+  "rms/SonyEricssonK800_240x320/.21/21.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.21/21_1.rms": {
+    "size": 26,
+    "sha256": "659d36ca563ba4622daabb36a71dafaf6060cdcbf89bb12e75426198496d272c"
+  },
+  "rms/SonyEricssonK800_240x320/.22/22.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.22/22_1.rms": {
+    "size": 26,
+    "sha256": "659d36ca563ba4622daabb36a71dafaf6060cdcbf89bb12e75426198496d272c"
+  },
+  "rms/SonyEricssonK800_240x320/.a/a.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.a/a_1.rms": {
+    "size": 2,
+    "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5.idx": {
+    "size": 40,
+    "sha256": "fc39d08a77b84bb7b70d82aac8ffcdbf5c80b7683d54fda93a887bd39a2ec665"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_1.rms": {
+    "size": 3,
+    "sha256": "fb50dc0717ff266cf9baf82b1ce7a1c2ef6d9247859680b11a19fb7077f5f222"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_2.rms": {
+    "size": 1,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_3.rms": {
+    "size": 15,
+    "sha256": "caa0953843d00bc84f7788328a29c0ccf5f69ee55024b5e53361c710da28f753"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_4.rms": {
+    "size": 3,
+    "sha256": "1b0b00609633820e4fe55ae97df614bb083736c6ef20bb7640b1ba8089ee6775"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_5.rms": {
+    "size": 3,
+    "sha256": "1b0b00609633820e4fe55ae97df614bb083736c6ef20bb7640b1ba8089ee6775"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_6.rms": {
+    "size": 3,
+    "sha256": "1b0b00609633820e4fe55ae97df614bb083736c6ef20bb7640b1ba8089ee6775"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_7.rms": {
+    "size": 3,
+    "sha256": "1b0b00609633820e4fe55ae97df614bb083736c6ef20bb7640b1ba8089ee6775"
+  },
+  "rms/SonyEricssonK800_240x320/.aab55d5/aab55d5_8.rms": {
+    "size": 3,
+    "sha256": "1b0b00609633820e4fe55ae97df614bb083736c6ef20bb7640b1ba8089ee6775"
+  },
+  "rms/SonyEricssonK800_240x320/.AccessToHttp/AccessToHttp.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.Anonim/Anonim.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimPhone/AnonimPhone.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimSelNum/AnonimSelNum.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimShop/AnonimShop.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimShop/AnonimShop_1.rms": {
+    "size": 4,
+    "sha256": "b40711a88c7039756fb8a73827eabe2c0fe5a0346ca7e0a104adc0fc764f528d"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimSMSInf/AnonimSMSInf.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimStat/AnonimStat.idx": {
+    "size": 20,
+    "sha256": "c9cf5860ecd466e357b761e0b1b7226b72e49c6b5a8f043df360c102b652d785"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimStat/AnonimStat_1.rms": {
+    "size": 13,
+    "sha256": "0e3bcbeadd9019489a54f389ca7775799bdfa646670b05d00fd9d7b647413b26"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimStat/AnonimStat_2.rms": {
+    "size": 13,
+    "sha256": "2739a2f204d9f9f6c30c7cfd7fdccd7da837dfebc8e28f1d31bee8c57f55e0fa"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimStat/AnonimStat_3.rms": {
+    "size": 13,
+    "sha256": "e51c7493a8822f05b1274f3a7ddfef58b560fdaf3b7de0ba54bedc57f929ec69"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimStatID/AnonimStatID.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.AnonimStatlastSend/AnonimStatlastSend.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.ARCADE/ARCADE.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.ARCADE/ARCADE_1.rms": {
+    "size": 1339,
+    "sha256": "2d0ed0c719cf557bce5627aa0d4f3e96808a4b5eb00ec3e9f568e5029f355a8d"
+  },
+  "rms/SonyEricssonK800_240x320/.ars/ars.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.ars/ars_1.rms": {
+    "size": 3,
+    "sha256": "728bf33aab1d32d4dca8fcc6a020d8baeb6b9910104541aa68c2d408154734fc"
+  },
+  "rms/SonyEricssonK800_240x320/.autoclose/autoclose.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.autoclose/autoclose_1.rms": {
+    "size": 1,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  "rms/SonyEricssonK800_240x320/.b/b.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.b/b_1.rms": {
+    "size": 5,
+    "sha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+  },
+  "rms/SonyEricssonK800_240x320/.b1/b1.idx": {
+    "size": 20,
+    "sha256": "c9cf5860ecd466e357b761e0b1b7226b72e49c6b5a8f043df360c102b652d785"
+  },
+  "rms/SonyEricssonK800_240x320/.b1/b1_1.rms": {
+    "size": 349,
+    "sha256": "64dab392685fb647ce7f4f18f049166d1e768eb9329331653e8b8f94aeaba148"
+  },
+  "rms/SonyEricssonK800_240x320/.b1/b1_2.rms": {
+    "size": 146,
+    "sha256": "8e0092fc13a3740c75d1fdcaa0918bad446613aaad73b2b598c03cfd6584e32f"
+  },
+  "rms/SonyEricssonK800_240x320/.b1/b1_3.rms": {
+    "size": 296,
+    "sha256": "fdace8bb03f7f69b48672afe007554776aae31ea865849af304b8679c0f5231f"
+  },
+  "rms/SonyEricssonK800_240x320/.BBRECORDS10/BBRECORDS10.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.BBRECORDS10/BBRECORDS10_1.rms": {
+    "size": 7,
+    "sha256": "7300813dfc2f362985bb5a3366f1b56d4c07c4d043e2907969375cafd6e2bbb5"
+  },
+  "rms/SonyEricssonK800_240x320/.BBRECORDS11/BBRECORDS11.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.BBRECORDS11/BBRECORDS11_1.rms": {
+    "size": 84,
+    "sha256": "913c06244ae3a2fbbd003575b0fde8cd48f1a3ff01dbd98e192917c30abb0337"
+  },
+  "rms/SonyEricssonK800_240x320/.birthday/birthday.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.Buggy3D.sav/Buggy3D.sav.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.Buggy3D.sav/Buggy3D.sav_1.rms": {
+    "size": 197,
+    "sha256": "839aead87084c0c76d0970cfdea297cbfb7e4978abc9d0dc4ccf4e08ba1bf6e2"
+  },
+  "rms/SonyEricssonK800_240x320/.c/c.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.c/c_1.rms": {
+    "size": 29,
+    "sha256": "12d7608b064f55711628d88fc96ca8b86e7f918f55cf4a6fd9bb9afd056aa1ab"
+  },
+  "rms/SonyEricssonK800_240x320/.chap/chap.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.chap/chap_1.rms": {
+    "size": 166,
+    "sha256": "ad5fbe3a441488e32733b5ef9507b260868d8c8091b0eca424185510576a037d"
+  },
+  "rms/SonyEricssonK800_240x320/.com.zeemote.zc.lzp/com.zeemote.zc.lzp.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.com.zeemote.zc.lzp/com.zeemote.zc.lzp_1.rms": {
+    "size": 19,
+    "sha256": "e98aa118f567c9cd8f8e19952d44cf4df2872637b4c078b4763ef97da1ac7f38"
+  },
+  "rms/SonyEricssonK800_240x320/.config/config.idx": {
+    "size": 12,
+    "sha256": "cbd1765e3c1275f1e9b523896ec19615e0b7d2d90aa403f12008af5561db8b72"
+  },
+  "rms/SonyEricssonK800_240x320/.config/Config_3.rms": {
+    "size": 8,
+    "sha256": "c96f25183bebd2f38bc13bc8d09bc7fcc5340cc6eb0aafc2c6a3f82c0f3889b0"
+  },
+  "rms/SonyEricssonK800_240x320/.crazyGame/crazyGame.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.crazyGame/crazyGame_1.rms": {
+    "size": 9,
+    "sha256": "c1a55026080627649a9e5f2226e3ce91f2c1b7959d429a312a0c96339108b6c9"
+  },
+  "rms/SonyEricssonK800_240x320/.currentLanguage2/currentLanguage2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.currentLanguage2/currentLanguage2_1.rms": {
+    "size": 1,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  "rms/SonyEricssonK800_240x320/.data/data.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.data/data_1.rms": {
+    "size": 508,
+    "sha256": "b614a9cc6fc51174eae0c6e4bdc56d78b0c22dca0e09cf192eca1ca47fb9e8e4"
+  },
+  "rms/SonyEricssonK800_240x320/.DCGGmS/DCGGmS.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.DCGGmS/DCGGmS_1.rms": {
+    "size": 412,
+    "sha256": "5fbc59ba0b57d1e929a4af5e15c8c13dd4c35f113c80ea691b849ffb06a8b89e"
+  },
+  "rms/SonyEricssonK800_240x320/.DCGSet/DCGSet.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.DCGSet/DCGSet_1.rms": {
+    "size": 4,
+    "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  },
+  "rms/SonyEricssonK800_240x320/.dirt/dirt.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.dirt/dirt_1.rms": {
+    "size": 98,
+    "sha256": "099026da9176c2839b8d174099d20dc3321f9ba14932a651b854b1c0067089e6"
+  },
+  "rms/SonyEricssonK800_240x320/.draft/draft.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.draft/draft_1.rms": {
+    "size": 4,
+    "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  },
+  "rms/SonyEricssonK800_240x320/.eGolf/eGolf.idx": {
+    "size": 24,
+    "sha256": "b7f97939c3e0095f0274b34c607b14832bd443cf413bca967d4f87fbd4fa5f67"
+  },
+  "rms/SonyEricssonK800_240x320/.eGolf/eGolf_1.rms": {
+    "size": 3,
+    "sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+  },
+  "rms/SonyEricssonK800_240x320/.eGolf/eGolf_2.rms": {
+    "size": 126,
+    "sha256": "ebc47d1683f1e8b6d506bf43f07f93e64fcb54ea8310a90211336139a80e706a"
+  },
+  "rms/SonyEricssonK800_240x320/.eGolf/eGolf_3.rms": {
+    "size": 99,
+    "sha256": "2d876b5874dc1b70c0ee281d005c22fb4b07d5eac118fafa6d73fde6877899dd"
+  },
+  "rms/SonyEricssonK800_240x320/.eGolf/eGolf_4.rms": {
+    "size": 5,
+    "sha256": "957b88b12730e646e0f33d3618b77dfa579e8231e3c59c7104be7165611c8027"
+  },
+  "rms/SonyEricssonK800_240x320/.Enranpture/Enranpture.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.Enranpture/Enranpture_1.rms": {
+    "size": 15,
+    "sha256": "ee61111fd733ae516f62160b62acdf11da19747524d357e5509baa9a38931c90"
+  },
+  "rms/SonyEricssonK800_240x320/.err/err.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.err/err_1.rms": {
+    "size": 126,
+    "sha256": "b855b37fca7edf3b50f44b52166cf467eecb1b46574a7911c3cc60035f0cb8bc"
+  },
+  "rms/SonyEricssonK800_240x320/.evolutionsettings/evolutionsettings.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.evolutionsettings/evolutionsettings_1.rms": {
+    "size": 5,
+    "sha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+  },
+  "rms/SonyEricssonK800_240x320/.fdgdominostory/fdgdominostory.idx": {
+    "size": 16,
+    "sha256": "8dc7f0efd97e61b043749aba3325075e7a6a59c3d6da98f2c4ab18fec6accdf1"
+  },
+  "rms/SonyEricssonK800_240x320/.fdgdominostory/fdgdominostory_1.rms": {
+    "size": 4,
+    "sha256": "1112da16eb081d8d3dedf4cfb31fb10f96d713988136da3dc00e9f0c8def0e0e"
+  },
+  "rms/SonyEricssonK800_240x320/.fdgdominostory/fdgdominostory_2.rms": {
+    "size": 27,
+    "sha256": "ea49aa9f6f6cf2d53d454e628ba5a339cc000230c4651655d0237711d747f50b"
+  },
+  "rms/SonyEricssonK800_240x320/.FFL_profile/FFL_profile.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.FFL_profile/FFL_profile_1.rms": {
+    "size": 647,
+    "sha256": "f5120c43b6caf3e7d1cb6cf0020a3755a2e403d804aa47b667b26cf5b75c7c71"
+  },
+  "rms/SonyEricssonK800_240x320/.flirdata/flirdata.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.flirdata/flirdata_1.rms": {
+    "size": 528,
+    "sha256": "2bf82b117501f0d7b25768d2d2a1f9a3b2574ae04798b4bf2ffadf153321cdda"
+  },
+  "rms/SonyEricssonK800_240x320/.FL_Options/FL_Options.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.FL_Options/FL_Options_1.rms": {
+    "size": 19,
+    "sha256": "c460ba7ef1683a1044fe9fb18e0f1d9e0a7ccb2ea0bc9c007c9b4714218a14b0"
+  },
+  "rms/SonyEricssonK800_240x320/.FL__RMP_OPT/FL__RMP_OPT.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.FL__RMP_OPT/FL__RMP_OPT_1.rms": {
+    "size": 1470,
+    "sha256": "31abc0bcb29d9a9fea6d1ed3eacee223c933b2366dc7c1adf0cc93dc01d22c4b"
+  },
+  "rms/SonyEricssonK800_240x320/.g/g.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.g/g_1.rms": {
+    "size": 788,
+    "sha256": "d26294b7172212c23098b3044a3fd7a58ead571b31e9abb2df3b74c049bad225"
+  },
+  "rms/SonyEricssonK800_240x320/.gamedata0/gamedata0.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.gamedata0/gamedata0_1.rms": {
+    "size": 1188,
+    "sha256": "f24b5112f2869dca067aa481c7b2b05dfecc586ab29f05fe57e910c8be185c29"
+  },
+  "rms/SonyEricssonK800_240x320/.gameDB/gameDB.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.gameDB/gameDB_1.rms": {
+    "size": 44,
+    "sha256": "6d23d99df0ca6b18ce4a577b3b95e0b69ddb2ead893fca2633024babeefcb245"
+  },
+  "rms/SonyEricssonK800_240x320/.GAME_SAVE/GAME_SAVE.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.GAME_SAVE/GAME_SAVE_1.rms": {
+    "size": 57,
+    "sha256": "e9acf5023e3abb34093b34d659c96cbee58db797abfe35c0e5a0c23be5dbc19f"
+  },
+  "rms/SonyEricssonK800_240x320/.GH4/GH4.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.GH4/GH4_1.rms": {
+    "size": 702,
+    "sha256": "69917c303c4f2f3746283e83a34e30ce0994f3fa40e1c1ba01d58b41734f0bb4"
+  },
+  "rms/SonyEricssonK800_240x320/.giachi/giachi.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.giachi/giachi_1.rms": {
+    "size": 134,
+    "sha256": "38a003c8f6d05773ad2a17e4695dd7762197278a2adec1a93514236c44863762"
+  },
+  "rms/SonyEricssonK800_240x320/.gisave/gisave.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.gisave/gisave_1.rms": {
+    "size": 16,
+    "sha256": "a73ec89fb93d5c180a877969d35b5674bac0330e16d35922a9598edd13f69829"
+  },
+  "rms/SonyEricssonK800_240x320/.gisettings/gisettings.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.gisettings/gisettings_1.rms": {
+    "size": 8,
+    "sha256": "ca3652447b6d14d2598960362a16b8cb4d1a1440300eafd245e85c60bd610b46"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave.idx": {
+    "size": 68,
+    "sha256": "cafe5cceb34495feeef2a79245204a6915501069c56cf2091bb6eeff29b14c64"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_1.rms": {
+    "size": 15,
+    "sha256": "5322fecfc92a5e3248a297a3df3eddfb9bd9049504272e4f572b87fa36d4b3bd"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_10.rms": {
+    "size": 4960,
+    "sha256": "f1da493bc6c428a87add77fe3fc6bed56727c782acbb51370e2d9e07191af9dd"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_11.rms": {
+    "size": 50,
+    "sha256": "cc2786e1f9910a9d811400edcddaf7075195f7a16b216dcbefba3bc7c4f2ae51"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_12.rms": {
+    "size": 205,
+    "sha256": "97779f7cae716a4243ac78cdd8c051cfbefdd111d26740978dd0f4c962c2aa7d"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_13.rms": {
+    "size": 4960,
+    "sha256": "f1da493bc6c428a87add77fe3fc6bed56727c782acbb51370e2d9e07191af9dd"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_14.rms": {
+    "size": 1360,
+    "sha256": "e5fa86d863f367b89108b44b23ea6b051f772ee32636442cc4dc9f5de35c44d7"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_15.rms": {
+    "size": 143,
+    "sha256": "660b0fd63d20d0f2b3aa7179d51400a3f10089a6a065c32c03b34c99ccbe5074"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_2.rms": {
+    "size": 9,
+    "sha256": "3e7077fd2f66d689e0cee6a7cf5b37bf2dca7c979af356d0a31cbc5c85605c7d"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_3.rms": {
+    "size": 1360,
+    "sha256": "e5fa86d863f367b89108b44b23ea6b051f772ee32636442cc4dc9f5de35c44d7"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_4.rms": {
+    "size": 4350,
+    "sha256": "0c45886eab4e475d9644708bb39be2b2ed267955414fa1f542eb072c88108793"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_5.rms": {
+    "size": 60,
+    "sha256": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_6.rms": {
+    "size": 50,
+    "sha256": "cc2786e1f9910a9d811400edcddaf7075195f7a16b216dcbefba3bc7c4f2ae51"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_7.rms": {
+    "size": 205,
+    "sha256": "97779f7cae716a4243ac78cdd8c051cfbefdd111d26740978dd0f4c962c2aa7d"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_8.rms": {
+    "size": 1360,
+    "sha256": "e5fa86d863f367b89108b44b23ea6b051f772ee32636442cc4dc9f5de35c44d7"
+  },
+  "rms/SonyEricssonK800_240x320/.GLBBSave/GLBBSave_9.rms": {
+    "size": 18600,
+    "sha256": "04acadf74fe3c96f622ced3b25d9d42fb5b76f68ead5b431bdc3fd086ebe720e"
+  },
+  "rms/SonyEricssonK800_240x320/.GL_POKER2008/GL_POKER2008.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.GL_POKER2008/GL_POKER2008_1.rms": {
+    "size": 811,
+    "sha256": "c689a353c12e050a95bc33d4a56eedcfa544ba84a8850eaecf25fc2953587b85"
+  },
+  "rms/SonyEricssonK800_240x320/.GoGoSave/GoGoSave.idx": {
+    "size": 16,
+    "sha256": "8dc7f0efd97e61b043749aba3325075e7a6a59c3d6da98f2c4ab18fec6accdf1"
+  },
+  "rms/SonyEricssonK800_240x320/.GoGoSave/GoGoSave_1.rms": {
+    "size": 12,
+    "sha256": "994643acf4213278b83fd245a7e4718236b3e6020a2ff5609a697e45a0801d2a"
+  },
+  "rms/SonyEricssonK800_240x320/.GoGoSave/GoGoSave_2.rms": {
+    "size": 876,
+    "sha256": "c25a13d792741981201a620fc1e5557cb6f0aa34ecec2200008eeb6ae630c9a6"
+  },
+  "rms/SonyEricssonK800_240x320/.h1/h1.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.HeliStrike/HeliStrike.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.HeliStrike/HeliStrike_1.rms": {
+    "size": 155,
+    "sha256": "3fa39042187c4b40550242a4ba8fe152be5463c787c1571700d0b61d64d84452"
+  },
+  "rms/SonyEricssonK800_240x320/.highscores/highscores.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.highscores/highscores_1.rms": {
+    "size": 118,
+    "sha256": "d2dc9557fa0de457086a65b883805355cfe6c1a7ca4e2d1ce60b01a3648194ef"
+  },
+  "rms/SonyEricssonK800_240x320/.HiRa/HiRa.idx": {
+    "size": 12,
+    "sha256": "8048dcc4f08aec44d9801a25a219d1dc99d3ac209c9d8bee98400661d8fd90e9"
+  },
+  "rms/SonyEricssonK800_240x320/.HiRa/HiRa_1.rms": {
+    "size": 192,
+    "sha256": "5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5"
+  },
+  "rms/SonyEricssonK800_240x320/.HoF/HoF.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.HoF/HoF_1.rms": {
+    "size": 38,
+    "sha256": "0a6f3244668ddc5adedf9c31d75161f5a58f81b49f035f52bf5f12b927f0cc82"
+  },
+  "rms/SonyEricssonK800_240x320/.hsnull/hsnull.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.hsnull/hsnull_1.rms": {
+    "size": 4,
+    "sha256": "f59ac1fa5c492dcb963481c90c9aee9922c38d83805dc3216964f0ad8089c4b9"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms.idx": {
+    "size": 96,
+    "sha256": "4c8f7ce4ed1a9e2bf699bcc15e6308012f38dd19a1e76d786783c2f84d458c56"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_1.rms": {
+    "size": 21,
+    "sha256": "008cbab050505f4f644a3653a3f827c546dc24e66197e1763f807960d3a419d3"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_10.rms": {
+    "size": 65,
+    "sha256": "fa661e676406a1651784a139d7d08da51492535aa6a0ca81fc2db3d77fc1f44e"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_11.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_12.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_13.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_14.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_15.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_16.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_17.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_18.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_19.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_2.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_20.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_21.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_22.rms": {
+    "size": 21,
+    "sha256": "5128c57db27840ce9edbb49b70453386227c78f9c9fc5f17a40af4df55f46f9c"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_3.rms": {
+    "size": 13,
+    "sha256": "e1d95bebf9dbdb9c8708772224466f158364e89cf38c949865e34971a03786e0"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_4.rms": {
+    "size": 7,
+    "sha256": "837885c8f8091aeaeb9ec3c3f85a6ff470a415e610b8ba3e49f9b33c9cf9d619"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_5.rms": {
+    "size": 7,
+    "sha256": "87b0f32c13b4f77b4d9ffc1f1d51553773b0c28ad7c1a87e0310b804c995b2fc"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_6.rms": {
+    "size": 10,
+    "sha256": "d61f1765004e58a2258772f4d8945220135ad1c90c94e0683f447db575cac191"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_7.rms": {
+    "size": 73,
+    "sha256": "9c56f48ae9bafd205262034bfcc2232b2c63348cb723d681ec39f13409f990cc"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_8.rms": {
+    "size": 3,
+    "sha256": "5787fe825530f21ff116ce01966a36410b00f4b319bf3d3d757297b93797f921"
+  },
+  "rms/SonyEricssonK800_240x320/.hsrms/hsrms_9.rms": {
+    "size": 4,
+    "sha256": "f8d61f76dd407ba26ddc1ee87d0e4b663ebf8bc1f38e75fa95e553f464ea7ef5"
+  },
+  "rms/SonyEricssonK800_240x320/.jbox/jbox.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.jbox/jbox_1.rms": {
+    "size": 2,
+    "sha256": "ed5ad332c106043712705210b4f3d1179e49c5cf426520c74cb8ec48b22b1961"
+  },
+  "rms/SonyEricssonK800_240x320/.lq_3d_t/lq_3d_t.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.mars/mars.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.mars/mars_1.rms": {
+    "size": 8,
+    "sha256": "ff89a96af9eae625e9a183ae522731517c9d2ee6789b6accd21335daf6ee47e7"
+  },
+  "rms/SonyEricssonK800_240x320/.MGA2_DATA/MGA2_DATA.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.MGA2_DATA/MGA2_DATA_1.rms": {
+    "size": 320,
+    "sha256": "79bd131aa66d0a60b548462a871da3f0c982eb1c42cc66f8a6cac37edd9d3f32"
+  },
+  "rms/SonyEricssonK800_240x320/.MILLIONAIRE4/MILLIONAIRE4.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.MILLIONAIRE4/MILLIONAIRE4_1.rms": {
+    "size": 50,
+    "sha256": "e65c43d7ede6e6b8982370247e130d5842c47fcb37efdf78e4069acff5291358"
+  },
+  "rms/SonyEricssonK800_240x320/.MMSBoxRMS/MMSBoxRMS.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.MMSBoxRMS2/MMSBoxRMS2.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.mode/mode.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.mode/mode_1.rms": {
+    "size": 1,
+    "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+  },
+  "rms/SonyEricssonK800_240x320/.NYNights2/NYNights2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.NYNights2/NYNights2_1.rms": {
+    "size": 1000,
+    "sha256": "8240db75b2324109236f468a640b160309f5a9040bb73a393e54e097c9d442ee"
+  },
+  "rms/SonyEricssonK800_240x320/.one/one.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.OpRa/OpRa.idx": {
+    "size": 12,
+    "sha256": "8048dcc4f08aec44d9801a25a219d1dc99d3ac209c9d8bee98400661d8fd90e9"
+  },
+  "rms/SonyEricssonK800_240x320/.OpRa/OpRa_1.rms": {
+    "size": 16,
+    "sha256": "ab758d4ce7c6dd1f504f0a0e079262ec142035e61b83014b40ca19e3c42821c2"
+  },
+  "rms/SonyEricssonK800_240x320/.opt/opt.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.opt/opt_1.rms": {
+    "size": 5,
+    "sha256": "d025250768843657946d0b294e41964e26806f42199b6f6d9f6ffd001874cdd1"
+  },
+  "rms/SonyEricssonK800_240x320/.options/options.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.options/options_1.rms": {
+    "size": 6,
+    "sha256": "43e1994655cf5498f12709cad4b2179008c8128e1d7cf851893197a7f578b625"
+  },
+  "rms/SonyEricssonK800_240x320/.ParisNights/ParisNights.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.ParisNights/ParisNights_1.rms": {
+    "size": 3206,
+    "sha256": "48bce7c888022ac0337b515e86b8aa4623f31bdd1275f77f3d324931cfc67a8e"
+  },
+  "rms/SonyEricssonK800_240x320/.password/password.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.password/password_1.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.pattern/pattern.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.pattern/pattern_1.rms": {
+    "size": 4,
+    "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  },
+  "rms/SonyEricssonK800_240x320/.peggle/peggle.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.peggle/peggle_1.rms": {
+    "size": 6500,
+    "sha256": "c202ef45284cfb2304649f80886d778da5c8afa321c3d3b9a10f3c4de1b2f4cf"
+  },
+  "rms/SonyEricssonK800_240x320/.planetriders/planetriders.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.planetriders/planetriders_1.rms": {
+    "size": 126,
+    "sha256": "2098b63677c8fa6184615c5638c5e7879da7e971416c030fa0a36c6cc93644af"
+  },
+  "rms/SonyEricssonK800_240x320/.PlatinumSudoku2/PlatinumSudoku2.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.PlatinumSudoku2/PlatinumSudoku2_1.rms": {
+    "size": 1740,
+    "sha256": "d579819271b320bf0cab1f732de8eebf4bb13ce35a805eb6e2dc183aa592351b"
+  },
+  "rms/SonyEricssonK800_240x320/.profiles/profiles.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.profiles/profiles_1.rms": {
+    "size": 188,
+    "sha256": "897b60014f98aaeae985b9fbd2654d5a8bbd82160a9c639ffba47ef389e59fa8"
+  },
+  "rms/SonyEricssonK800_240x320/.PUZZLE_POOL/PUZZLE_POOL.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.PUZZLE_POOL/PUZZLE_POOL_1.rms": {
+    "size": 404,
+    "sha256": "e6e1cb4ef3ad78804fdf2a0c5c3ad1e0a8bdb4906fb5d01b8ef4793ab5869b52"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq.idx": {
+    "size": 68,
+    "sha256": "cafe5cceb34495feeef2a79245204a6915501069c56cf2091bb6eeff29b14c64"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_1.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_10.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_11.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_12.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_13.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_14.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_15.rms": {
+    "size": 5,
+    "sha256": "c2763f6cbb006cfc3735b3fd8df5a98c0ea73278b08673af2953d14f9d58ceef"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_2.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_3.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_4.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_5.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_6.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_7.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_8.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.qqq/qqq_9.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.r/r.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.R33/R33.idx": {
+    "size": 12,
+    "sha256": "8048dcc4f08aec44d9801a25a219d1dc99d3ac209c9d8bee98400661d8fd90e9"
+  },
+  "rms/SonyEricssonK800_240x320/.R33/R33_1.rms": {
+    "size": 1780,
+    "sha256": "a9a7ecb80c1084721baf5333fa859e13cc293f11180d349eeef6742fdec8b764"
+  },
+  "rms/SonyEricssonK800_240x320/.R4/R4.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.R4/R4_1.rms": {
+    "size": 8,
+    "sha256": "601657da685528a70db443696162e7d26f76ee38faa01c29ba2d3e18263808e7"
+  },
+  "rms/SonyEricssonK800_240x320/.RECSTR1/RECSTR1.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.RECSTR1/RECSTR1_1.rms": {
+    "size": 7,
+    "sha256": "ac82e3cd5011c942105aa13776bd49aa98bde66665a3e1228801ae7f5f60aafa"
+  },
+  "rms/SonyEricssonK800_240x320/.RECSTR3/RECSTR3.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.RECSTR3/RECSTR3_1.rms": {
+    "size": 349,
+    "sha256": "0248383088079f9ccc2a294448eaec957f0e4a4eb8d6868d725f6ac912316cb4"
+  },
+  "rms/SonyEricssonK800_240x320/.resp/resp.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.resp/resp_1.rms": {
+    "size": 1,
+    "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+  },
+  "rms/SonyEricssonK800_240x320/.rms/rms.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.rms/rms_1.rms": {
+    "size": 1024,
+    "sha256": "211ad1f3686a0740dc42993bfbd0955a81e33f11510a0fe6a7441123e9b75803"
+  },
+  "rms/SonyEricssonK800_240x320/.RMS0/RMS0.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.RMS0/RMS0_1.rms": {
+    "size": 182,
+    "sha256": "d73a80940718eaa37254a94773613c0a7779c7d9a5f12b2685c59e5060816766"
+  },
+  "rms/SonyEricssonK800_240x320/.RockBola1/RockBola1.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.RockBola1/RockBola1_1.rms": {
+    "size": 35,
+    "sha256": "13d8f188dc976c20c0b358f5ae01d0d266d4252399220de8c7cd222ab51c1c48"
+  },
+  "rms/SonyEricssonK800_240x320/.RRR3_6_SaveData.dat/RRR3_6_SaveData.dat.idx": {
+    "size": 12,
+    "sha256": "8048dcc4f08aec44d9801a25a219d1dc99d3ac209c9d8bee98400661d8fd90e9"
+  },
+  "rms/SonyEricssonK800_240x320/.RRR3_6_SaveData.dat/RRR3_6_SaveData.dat_1.rms": {
+    "size": 1872,
+    "sha256": "b9b10d4abacb3b51c59cb1635ce1d314017163495a65cb7236dbdf5c501b3eb0"
+  },
+  "rms/SonyEricssonK800_240x320/.RSAD8/RSAD8.idx": {
+    "size": 12,
+    "sha256": "59823e446dec564bbb137787b0d2fdd51d74c8170effeb8554b7da91716d1685"
+  },
+  "rms/SonyEricssonK800_240x320/.RSAD8/RSAD8_2.rms": {
+    "size": 40,
+    "sha256": "31bf892fff6033646390eb3c6868745273f8e30ece809c4aae2741ebffaaaa9f"
+  },
+  "rms/SonyEricssonK800_240x320/.ruprofiles/ruprofiles.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.ruprofiles/ruprofiles_1.rms": {
+    "size": 182,
+    "sha256": "554951b11607aac6b254e24c9fc7845a3f4fce084f00dd8cede25172c20a7951"
+  },
+  "rms/SonyEricssonK800_240x320/.rusaveН/rusaveН.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.rusaveН/rusaveН_1.rms": {
+    "size": 35,
+    "sha256": "f509d43681e8d70a8e7728ff08bb9269146a84a984e73145557f87c66d0f9f19"
+  },
+  "rms/SonyEricssonK800_240x320/.s/s.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.s/s_1.rms": {
+    "size": 212,
+    "sha256": "ec58b9e468e881eb7374f6e67397231a3b994134cd78fe9123dd8a81f0449534"
+  },
+  "rms/SonyEricssonK800_240x320/.savegame/savegame.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.savegame/savegame_1.rms": {
+    "size": 4096,
+    "sha256": "dbd7b95fef96889385a3e79a086b45e3d1e26dfe8e5feeacc7c51246b794ab47"
+  },
+  "rms/SonyEricssonK800_240x320/.Scores/Scores.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.Scores/Scores_1.rms": {
+    "size": 302,
+    "sha256": "103d46d5d44733b903a86b1d5cfec56b0f9c21460e4a49e4f4ae2beb48be3f25"
+  },
+  "rms/SonyEricssonK800_240x320/.scroller/scroller.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.scroller/scroller_1.rms": {
+    "size": 18,
+    "sha256": "d65793286434e9a03bd9fd4499c0649e6bc7743164f70e3204b4057048e888ef"
+  },
+  "rms/SonyEricssonK800_240x320/.send/send.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.send/send_1.rms": {
+    "size": 4,
+    "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  },
+  "rms/SonyEricssonK800_240x320/.set/set.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.set/set_1.rms": {
+    "size": 8,
+    "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  "rms/SonyEricssonK800_240x320/.settings/settings.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.settings/settings_1.rms": {
+    "size": 150,
+    "sha256": "404413280dce3123bc5eae327bfe40ddd73f86982a08bc94b276a325225e7635"
+  },
+  "rms/SonyEricssonK800_240x320/.sign/sign.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.sign/sign_1.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.SmsBox-Sex-Instructor2RMS/SmsBox-Sex-Instructor2RMS.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp.idx": {
+    "size": 44,
+    "sha256": "717159032de659de155f3ae55942275e806d04cc2a935a0b2d6e7edd8e4f48bf"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_1.rms": {
+    "size": 352,
+    "sha256": "0c944891c734800ce3f428501308ab1505bfa1daea0bbe729d983ece83080b0f"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_2.rms": {
+    "size": 256,
+    "sha256": "9096816aadeb74e56b6c31163bf7f9a84feff402149d58bf362175ab92ed6bb7"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_3.rms": {
+    "size": 109,
+    "sha256": "6e14833ba2e82f5eeb97fa63f0dfeb98275684418e32fcd9354df0b492c0268c"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_4.rms": {
+    "size": 210,
+    "sha256": "2223a35cd4900c84c7c0758766aa7d605a62d31d9d9cf9b16f425a01eee17374"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_5.rms": {
+    "size": 392,
+    "sha256": "ac429757bcc6bb77829e66261027f08a4a7cf163a7413fdb292285b1dedc5fff"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_6.rms": {
+    "size": 47,
+    "sha256": "aa4426f98ca87041fa2eda4b6abf78c5f1e6d7eb3dfe2f7318dee6d73f18572d"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_7.rms": {
+    "size": 47,
+    "sha256": "0080f886e6d9f619bdf64cabdff95e3ff70de74368e9e9941d2ae23d6196d500"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_8.rms": {
+    "size": 47,
+    "sha256": "590544a3dfaed9df421b96d2d84a2cbcaf53bcda15c09f0d142ef2ae50c9aad0"
+  },
+  "rms/SonyEricssonK800_240x320/.sp/sp_9.rms": {
+    "size": 47,
+    "sha256": "24da62100d3df458c2ee36dbfee2058cc86cf4198a5e32028931649c05900e1c"
+  },
+  "rms/SonyEricssonK800_240x320/.STATS/STATS.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.STATS/STATS_1.rms": {
+    "size": 813,
+    "sha256": "35cb452502990ec242e5aa79819a7531b59d3163d79c06776f22a545203eaaad"
+  },
+  "rms/SonyEricssonK800_240x320/.sulthan.paintball/sulthan.paintball.idx": {
+    "size": 20,
+    "sha256": "c9cf5860ecd466e357b761e0b1b7226b72e49c6b5a8f043df360c102b652d785"
+  },
+  "rms/SonyEricssonK800_240x320/.sulthan.paintball/sulthan.paintball_1.rms": {
+    "size": 10,
+    "sha256": "41dace7cef7a4e7d46db61603eeece4856914e06d1388d5ec5a4a5f93ced2d31"
+  },
+  "rms/SonyEricssonK800_240x320/.sulthan.paintball/sulthan.paintball_2.rms": {
+    "size": 927,
+    "sha256": "c254f56f3aeaaa547973cb0dd0502d00d7dcca6f5f2e46c08551687c3d457b1b"
+  },
+  "rms/SonyEricssonK800_240x320/.sulthan.paintball/sulthan.paintball_3.rms": {
+    "size": 98,
+    "sha256": "a887c66e3370df07c324b162326cb56bf41bbc48ef7b528da2f25a377d7bd91b"
+  },
+  "rms/SonyEricssonK800_240x320/.template.1p_0/template.1p_0.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.template.1p_0/template.1p_0_1.rms": {
+    "size": 512,
+    "sha256": "0833869e4fa27de581b3293fc3f9226ab8f2f4aff44ed63d10733b5832e60d58"
+  },
+  "rms/SonyEricssonK800_240x320/.TicTacToe/TicTacToe.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.TicTacToe/TicTacToe_1.rms": {
+    "size": 51,
+    "sha256": "6631f6c95768b786f223838510994b0de60e04874285d5e06aab57db4690b56b"
+  },
+  "rms/SonyEricssonK800_240x320/.timeout/timeout.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.timeout/timeout_1.rms": {
+    "size": 1,
+    "sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+  },
+  "rms/SonyEricssonK800_240x320/.Trophies/Trophies.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.Trophies/Trophies_1.rms": {
+    "size": 202,
+    "sha256": "a5ec08a98aca3c3eeb858d005d0e44cc82630ff09edb9c7eb06d1d3055ab5275"
+  },
+  "rms/SonyEricssonK800_240x320/.two/two.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.two/two_1.rms": {
+    "size": 10,
+    "sha256": "738563c4b147dcc891c9433f474f580017ab1b7ad0f513e226c6f2bf8424dcf3"
+  },
+  "rms/SonyEricssonK800_240x320/.UNO/UNO.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.UNO/UNO_1.rms": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rms/SonyEricssonK800_240x320/.VoiceCardRMSCard/VoiceCardRMSCard.idx": {
+    "size": 8,
+    "sha256": "cbbc48750debb8535093b3deaf88ac7f4cff87425576a58de2bac754acdb4616"
+  },
+  "rms/SonyEricssonK800_240x320/.WSC20093D.rms/WSC20093D.rms.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.WSC20093D.rms/WSC20093D.rms_1.rms": {
+    "size": 1478,
+    "sha256": "06c2f3397214d8d301319a60de16876b9b162df7d8d74e47faa78eeaba9fe176"
+  },
+  "rms/SonyEricssonK800_240x320/.xRailxShooterxV.2xA.Kiparx/xRailxShooterxV.2xA.Kiparx.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/.xRailxShooterxV.2xA.Kiparx/xRailxShooterxV.2xA.Kiparx_1.rms": {
+    "size": 13,
+    "sha256": "7046ba6ce8ad569f4d0f50516312c4b1bdd226cdad8c5f7142b8c08bf7288d46"
+  },
+  "rms/SonyEricssonK800_240x320/._JurassicTennis/_JurassicTennis.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK800_240x320/._JurassicTennis/_JurassicTennis_1.rms": {
+    "size": 7,
+    "sha256": "90ad27d9ae0eeeacefb0efe4b80393eb1cedfea5a8eb9400f40ea320c2af2fa5"
+  },
+  "rms/SonyEricssonK750_176x220/.BBRECORDS10/BBRECORDS10.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK750_176x220/.BBRECORDS10/BBRECORDS10_1.rms": {
+    "size": 7,
+    "sha256": "7300813dfc2f362985bb5a3366f1b56d4c07c4d043e2907969375cafd6e2bbb5"
+  },
+  "rms/SonyEricssonK750_176x220/.BBRECORDS11/BBRECORDS11.idx": {
+    "size": 12,
+    "sha256": "1abf51662b6bfaa68fb134fc01e0299f80ca688fc6be40505eeba09ecdb84437"
+  },
+  "rms/SonyEricssonK750_176x220/.BBRECORDS11/BBRECORDS11_1.rms": {
+    "size": 84,
+    "sha256": "913c06244ae3a2fbbd003575b0fde8cd48f1a3ff01dbd98e192917c30abb0337"
+  },
+  "jre/bin/awt.dll": {
+    "size": 995438,
+    "sha256": "53e5289c718b4a455075c534399566434728d6531f5b1bfc24a3fba22dc4ad9e"
+  },
+  "jre/bin/cmm.dll": {
+    "size": 139374,
+    "sha256": "68899879479b95d52eacf232530056a380ee8d55745e90b99210bb462205d176"
+  },
+  "jre/bin/dcpr.dll": {
+    "size": 139375,
+    "sha256": "855962196bc072f538bcb66b5117227b54c5060f7925d17837a89dfb6e61074d"
+  },
+  "jre/bin/dt_shmem.dll": {
+    "size": 24689,
+    "sha256": "6a3a5f64ae0fe099e8fd5ee3b08e5f2fd14fb8beb67846c1753541f2a2ab5ad8"
+  },
+  "jre/bin/dt_socket.dll": {
+    "size": 20595,
+    "sha256": "680bb7413dba42cedf43b6fb3cf291de40d6109b178a1adb25218660822101f6"
+  },
+  "jre/bin/eula.dll": {
+    "size": 61547,
+    "sha256": "b3eb11f30e9b45d136571a8f5ade7b527b4880861dea661742ce703d329e4e88"
+  },
+  "jre/bin/fontmanager.dll": {
+    "size": 331907,
+    "sha256": "639bd4301c257375ca6b63b76b33b07ee81b8d195b972b65444f2d5415845086"
+  },
+  "jre/bin/hpi.dll": {
+    "size": 28791,
+    "sha256": "d7d572e15cc8b0efc61f43d073e0a64959e22e7ba80803fe3c4c6c15f49059c1"
+  },
+  "jre/bin/hprof.dll": {
+    "size": 49258,
+    "sha256": "91f0a301174e1fae95374a073f0ad135b82f90955375a7afcf6b3e250f7d49da"
+  },
+  "jre/bin/ioser12.dll": {
+    "size": 24715,
+    "sha256": "c3a8fa406dde21a687dbabb613ba21129a4fbbe7ec2ca891f519f7a33f857142"
+  },
+  "jre/bin/jaas_nt.dll": {
+    "size": 20611,
+    "sha256": "543eb673e8390b9f4e61a347bd1a4298df812228e6ea17a254cc647589792f9a"
+  },
+  "jre/bin/java.dll": {
+    "size": 102515,
+    "sha256": "62cfaf97d36fd5889f09c4388dde2b401e5255e54c02e7bdbe70d7b19b12bfc5"
+  },
+  "jre/bin/java.exe": {
+    "size": 45161,
+    "sha256": "13eebb15cb796fdb3fcc479eebbc4a4e5000878d0949787c30df7534d2933819"
+  },
+  "jre/bin/javaw.exe": {
+    "size": 45163,
+    "sha256": "065c61b9c556ea638beda7803698bf28c2c3ff8468001ea4e7c92ac5212e8337"
+  },
+  "jre/bin/jawt.dll": {
+    "size": 20592,
+    "sha256": "ea947a703f35e64df7c0e3e10d1fd8a83dbd1a1846158c8b85042a5a9fb9147e"
+  },
+  "jre/bin/jcov.dll": {
+    "size": 61544,
+    "sha256": "d0cec292b7206fdb1b748d3d1e434af4ece90e0f6da24c6382f928c06e5e1485"
+  },
+  "jre/bin/JdbcOdbc.dll": {
+    "size": 49278,
+    "sha256": "6a1a6168cbb049f909f03f777baa659ba7109b4aa5ea2bf9cfbd5df06efaaa23"
+  },
+  "jre/bin/jdwp.dll": {
+    "size": 102505,
+    "sha256": "76e50f091d8fa44f07332c15be60683549bde6a9db73682f09ce0de6dda83454"
+  },
+  "jre/bin/jpeg.dll": {
+    "size": 122992,
+    "sha256": "e1694d3916e24234430983e49c8b8d82604e3b83800e5e303ee35145310cfc8c"
+  },
+  "jre/bin/jpicom32.dll": {
+    "size": 82035,
+    "sha256": "12efa214f238c0966acde24f0c597bbf0d512a3f8900e3380a35f0d5cbac8634"
+  },
+  "jre/bin/jpiexp32.dll": {
+    "size": 98419,
+    "sha256": "db6c506a717e38ba30e9e69ebb4b99dcb24847751fb1b2029e405598f489030f"
+  },
+  "jre/bin/jpins4.dll": {
+    "size": 28783,
+    "sha256": "9dc619cc284ab4105a92f60aabd6760dfbdffb7079da53d1ae5a3189a1dea472"
+  },
+  "jre/bin/jpins6.dll": {
+    "size": 41071,
+    "sha256": "ce3e393af6874e1aa8406c7c9debfa5d25d4fa5c0d3af82847d19b060a475f88"
+  },
+  "jre/bin/jpins7.dll": {
+    "size": 45167,
+    "sha256": "6aa6e42259ee78ae16548247b8ff04c5e2ccfdb2a82cc069c4fec75a66f66140"
+  },
+  "jre/bin/jpinsp.dll": {
+    "size": 86127,
+    "sha256": "fd917aa99248de5beba392ae604b27d020df53b8820aa0f7e06a89631dc4de16"
+  },
+  "jre/bin/jpishare.dll": {
+    "size": 77939,
+    "sha256": "defd65d237acf553fe598e152fd542ac488743e21b01d90851adbfa45ee0c69f"
+  },
+  "jre/bin/jsound.dll": {
+    "size": 143480,
+    "sha256": "e624ea88cf38e141a672c1d80d0610e31abff0986285040887398c58bfa18a0a"
+  },
+  "jre/bin/net.dll": {
+    "size": 57455,
+    "sha256": "ad88ce4b187d53ac3777f0661b8b780920d1fa931733c9b414720f3e474901dc"
+  },
+  "jre/bin/nio.dll": {
+    "size": 32880,
+    "sha256": "00bb315ed8a5b2800a742a1846260f9e8b15b33385c4af63342cda9c6af12a17"
+  },
+  "jre/bin/verify.dll": {
+    "size": 57453,
+    "sha256": "65a95ddfc975c1cb3c3052829ef86c3ac72a1e91e0aa7e38290880cec0511bd2"
+  },
+  "jre/bin/zip.dll": {
+    "size": 57460,
+    "sha256": "d66d2a7272b48cd7ae9fe3b4569fa9bde2001f5156d12653116573ca0be6c178"
+  },
+  "jre/lib/charsets.jar": {
+    "size": 6112383,
+    "sha256": "ac64e5d2e1739f68742efc3833104b3b340d441ef7ee4db0fcb7b8acb956df5e"
+  },
+  "jre/lib/font.properties": {
+    "size": 4376,
+    "sha256": "5f66444127a92efd66be4a8b2f0ccfb65b112fa67b0cd824c2102942c46ac29b"
+  },
+  "jre/lib/font.properties.CP1250": {
+    "size": 4445,
+    "sha256": "08e4e491f9895e159b11242dc462af97a518cb28f55a6ecaef25c49d15d5694a"
+  },
+  "jre/lib/font.properties.CP1251": {
+    "size": 4445,
+    "sha256": "8192c0ea5f6dfcbcf1dbe8f073c46c47c267e10be3fd264399578555c5536b21"
+  },
+  "jre/lib/font.properties.CP1253": {
+    "size": 4445,
+    "sha256": "4b77bc91af5b90c7e3bd70e9b3f584354e777cdc1e340eab9fc7d8516f31f197"
+  },
+  "jre/lib/font.properties.CP1254": {
+    "size": 4445,
+    "sha256": "b1eab49d27b4ca075a4c46f78df8f127ebd6a43598f0727b7c7d45d0ed95fd47"
+  },
+  "jre/lib/font.properties.CP1256": {
+    "size": 4219,
+    "sha256": "23a2f926fae168579bae6bdae0b0b69d602bdf4e724a20a5c40ead7f125063d5"
+  },
+  "jre/lib/font.properties.CP1257": {
+    "size": 4445,
+    "sha256": "be0ce57fce0256831bf4289ada7e1b52591cbd99a627b525865f8836ef8d9f93"
+  },
+  "jre/lib/font.properties.hi": {
+    "size": 5540,
+    "sha256": "22e56c085796cbd976e00891cd817c27fc9f9c38e025cf06862814ad5d0f313b"
+  },
+  "jre/lib/font.properties.iw": {
+    "size": 2976,
+    "sha256": "4e0c7c70a6120ab4eaf371d3bbd16c9dc0e43ef67d4aa67c1b243324f1a02795"
+  },
+  "jre/lib/font.properties.ja": {
+    "size": 6050,
+    "sha256": "cbbbf9de754b7c01a55e5bdf58099de7b1c4355f12e03d982487302aa02921fa"
+  },
+  "jre/lib/font.properties.ko": {
+    "size": 5476,
+    "sha256": "63f871cad5f7bfdb0bad46641d0834cb52cae42a6045d289b51cfb51aad51bf5"
+  },
+  "jre/lib/font.properties.MS950_HKSCS": {
+    "size": 7416,
+    "sha256": "2b9c3d4070bf2c2fa41809090881a521f95428064cec891ceb4c121c26d0c4d8"
+  },
+  "jre/lib/font.properties.ru": {
+    "size": 4463,
+    "sha256": "32e0832433ac66e73fb11972b74f58fb0e48b1595b3b31fc3b3e35ab703c572c"
+  },
+  "jre/lib/font.properties.th": {
+    "size": 5405,
+    "sha256": "93cdfbb066079183a1a4ba5af0e0c65322bf2f200ea7377f00cea858798ccdda"
+  },
+  "jre/lib/font.properties.zh": {
+    "size": 5357,
+    "sha256": "8936c28995b1845e283472e7cb1fff8fae2d1eea46f32089bd38d2cde6738f09"
+  },
+  "jre/lib/font.properties.zh.98": {
+    "size": 5360,
+    "sha256": "64f121c466bbe0409c8de56a2716f618895daa83124dff61d9cf35752bb8ff49"
+  },
+  "jre/lib/font.properties.zh_CN_GB18030": {
+    "size": 5596,
+    "sha256": "f7dcb795049d15bd1748f0e770230d05cd0bf69c1c38dcf93ef1bda3cde3d10b"
+  },
+  "jre/lib/font.properties.zh_TW": {
+    "size": 5852,
+    "sha256": "85980bf37a561e711182f6198f42a33a98688826b8f444817b85b58d68d73179"
+  },
+  "jre/lib/font.properties.zh_TW.95": {
+    "size": 5509,
+    "sha256": "c90f3b7d7133cc04671d84985de3c7e435c0c31902d3e759ed6d3f19f2069fa2"
+  },
+  "jre/lib/font.properties.zh_TW_MS950_HKSCS": {
+    "size": 7422,
+    "sha256": "b4b81113ae793c7beb7808fe45c57ee5a41c3eb005688acf1086a3489d88e14d"
+  },
+  "jre/lib/rt.jar": {
+    "size": 26594422,
+    "sha256": "e2a5eb1a97f6e616e086ab98a99fd9e0ef1d0c7e04666d8e2fe5080650494ba8"
+  },
+  "jre/lib/tzmappings": {
+    "size": 7281,
+    "sha256": "d7be68dd2817762368a6ba1ffeaf046c52090ec4d20609031d847b3bb509e74c"
+  },
+  "jre/lib/audio/soundbank.gm": {
+    "size": 493589,
+    "sha256": "a0e49e6eb3cc76cb9f7338938285fa9ba9493be021e799e0a0e6df383526888e"
+  },
+  "jre/lib/i386/jvm.cfg": {
+    "size": 671,
+    "sha256": "882abfaa6cdde61aabc70a98d6b2df8cd8f618c17c7329ff85414d0c5568cc16"
+  },
+  "jre/lib/zi/ZoneInfoMappings": {
+    "size": 13801,
+    "sha256": "7b00cf1c43982d9fa445f7587ade8c897e2e424ad9aec0fdc86b62a4bec3c1c1"
+  },
+  "jre/bin/client/jvm.dll": {
+    "size": 1253506,
+    "sha256": "241c2ea0e3747716769c5fe65cd4b011dd09785273144e709e010b775b28ab13"
+  },
+  "jre/bin/client/Xusage.txt": {
+    "size": 1410,
+    "sha256": "efdbe16ed5d12dcfc6f9503324d7d9e938887645387a222eb9ed7d26b0e13d0d"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "bundled=False,arguments=0": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \n{ROOT}"
+    }
+  },
+  "bundled=False,arguments=1": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar example.jar\n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar example.jar\n{ROOT}"
+    }
+  },
+  "bundled=False,arguments=2": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"a game.jar\" -device SonyEricssonW900i\n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"a game.jar\" -device SonyEricssonW900i\n{ROOT}"
+    }
+  },
+  "bundled=False,arguments=3": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"中文 游戏.jar\"\n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"中文 游戏.jar\"\n{ROOT}"
+    }
+  },
+  "bundled=True,arguments=0": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \n{ROOT}"
+    }
+  },
+  "bundled=True,arguments=1": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar example.jar\n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar example.jar\n{ROOT}"
+    }
+  },
+  "bundled=True,arguments=2": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"a game.jar\" -device SonyEricssonW900i\n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"a game.jar\" -device SonyEricssonW900i\n{ROOT}"
+    }
+  },
+  "bundled=True,arguments=3": {
+    "equal": true,
+    "original": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"中文 游戏.jar\"\n{ROOT}"
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "child_trace": "jre\\bin\\javaw.exe -jar \"{ROOT}\\KEmulator.jar\" -jar \"中文 游戏.jar\"\n{ROOT}"
+    }
+  }
+}

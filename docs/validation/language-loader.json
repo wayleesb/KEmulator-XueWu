@@ -1,0 +1,42 @@
+{
+  "default": {
+    "actual_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "expected_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "passed": true
+  },
+  "chinese": {
+    "actual_codepoints": "9009 9879 2e 2e 2e",
+    "expected_codepoints": "9009 9879 2e 2e 2e",
+    "passed": true
+  },
+  "english": {
+    "actual_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "expected_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "passed": true
+  },
+  "russian": {
+    "actual_codepoints": "41d 430 441 442 440 43e 439 43a 438 2e 2e 2e",
+    "expected_codepoints": "41d 430 441 442 440 43e 439 43a 438 2e 2e 2e",
+    "passed": true
+  },
+  "unset": {
+    "actual_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "expected_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "passed": true
+  },
+  "invalid": {
+    "actual_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "expected_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "passed": true
+  },
+  "missing_selected_pack": {
+    "actual_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "expected_codepoints": "4f 70 74 69 6f 6e 73 2e 2e 2e",
+    "passed": true
+  },
+  "custom_default": {
+    "actual_codepoints": "43 75 73 74 6f 6d 20 74 72 61 6e 73 6c 61 74 69 6f 6e",
+    "expected_codepoints": "43 75 73 74 6f 6d 20 74 72 61 6e 73 6c 61 74 69 6f 6e",
+    "passed": true
+  }
+}

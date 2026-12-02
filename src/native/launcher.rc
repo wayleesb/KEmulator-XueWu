@@ -1,0 +1,5 @@
+LANGUAGE 4, 2
+107 ICON "launcher.ico"
+7 6 "launcher-strings.bin"
+LANGUAGE 9, 1
+1 24 "launcher.manifest"

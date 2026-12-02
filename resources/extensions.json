@@ -1,0 +1,9 @@
+{
+  "emulator/ui/swt/bk.class": {
+    "reason": "用户要求在选项中选择并保存界面语言；保留全部原版成员。",
+    "fields": {
+      "interfaceLanguage:Ljava/lang/String;": 2,
+      "interfaceLanguageCombo:Lorg/eclipse/swt/widgets/Combo;": 2
+    }
+  }
+}

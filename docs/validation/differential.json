@@ -1,0 +1,238 @@
+{
+  "awt-lwj": {
+    "original": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|3018968b:28698ec7:2:3",
+        "PROBE|font0|16:13:125",
+        "PROBE|font1|19:15:142",
+        "PROBE|font2|21:17:156",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|3018968b:28698ec7:2:3",
+        "PROBE|font0|16:13:125",
+        "PROBE|font1|19:15:142",
+        "PROBE|font2|21:17:156",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "equal": true
+  },
+  "swt-lwj": {
+    "original": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|331405e0:28698ec7:2:3",
+        "PROBE|font0|16:13:141",
+        "PROBE|font1|16:13:141",
+        "PROBE|font2|16:13:141",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|331405e0:28698ec7:2:3",
+        "PROBE|font0|16:13:141",
+        "PROBE|font1|16:13:141",
+        "PROBE|font2|16:13:141",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "equal": true
+  },
+  "awt-wgl": {
+    "original": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|3018968b:28698ec7:2:3",
+        "PROBE|font0|16:13:125",
+        "PROBE|font1|19:15:142",
+        "PROBE|font2|21:17:156",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|3018968b:28698ec7:2:3",
+        "PROBE|font0|16:13:125",
+        "PROBE|font1|19:15:142",
+        "PROBE|font2|21:17:156",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "equal": true
+  },
+  "swt-wgl": {
+    "original": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|331405e0:28698ec7:2:3",
+        "PROBE|font0|16:13:141",
+        "PROBE|font1|16:13:141",
+        "PROBE|font2|16:13:141",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "rebuilt": {
+      "exit_code": 0,
+      "results": [
+        "PROBE|images|331405e0:28698ec7:2:3",
+        "PROBE|font0|16:13:141",
+        "PROBE|font1|16:13:141",
+        "PROBE|font2|16:13:141",
+        "PROBE|sprites|7aad1a19:1",
+        "PROBE|widgets|a1bc:4:3:2:0",
+        "PROBE|records|1:3:5:c04917b3",
+        "PROBE|reopen|1:5:3",
+        "PROBE|transforms|58adf598",
+        "PROBE|matrices|511:8de71090",
+        "PROBE|parser|155eb",
+        "PROBE|audio0|100:200:300:300:200:0:0",
+        "PROBE|audio1|100:200:300:300:200:0:0",
+        "PROBE|http|200:aef4375f:fixed",
+        "PROBE|render3D|3b856c65",
+        "PROBE|error-image|java.lang.IllegalArgumentException",
+        "PROBE|error-text|NO_ERROR",
+        "PROBE|error-rms|javax.microedition.rms.RecordStoreNotFoundException",
+        "PROBE|complete|0"
+      ],
+      "rms": {
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe.idx": "10a656ad82dd35c63ef1eac92522bb691c24867f7490d5796e80fb3b319571a1",
+        "SonyEricssonW900i_240x320/.RecoveredProbe/RecoveredProbe_1.rms": "761ca8fd7dd51248e00a7dc1c746bbde94e51cb06aa67194843c495a863e0106"
+      }
+    },
+    "equal": true
+  }
+}

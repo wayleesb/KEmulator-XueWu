@@ -1,0 +1,46 @@
+{
+  "base": "H:\\KEmulator\\build\\phantom160-ymrcaueo",
+  "game_sha256": "5cd9f209696a3e18180c28b0dcd48d9dc573589c2257ecb5df7902b9cb658be8",
+  "original": {
+    "pid": 40500,
+    "exit_code": 0,
+    "nokia_pid": 21568,
+    "nokia_exit_code": null
+  },
+  "rebuilt": {
+    "pid": 54180,
+    "exit_code": 0,
+    "nokia_pid": 43344,
+    "nokia_exit_code": null
+  },
+  "configuration_change": {
+    "path": "H:\\KEmulator\\dist\\KEmulator.Lite.v0.9.8.Portable\\property.txt",
+    "backup": "H:\\KEmulator\\build\\phantom160-ymrcaueo\\release-property-before.txt",
+    "updated_properties": {
+      "Device": "Nokia 6101",
+      "SCREEN_WIDTH": "128",
+      "SCREEN_HEIGHT": "160"
+    },
+    "core_binary_unchanged": true,
+    "jar_sha256": "a4d2d3002216e8460dd07d2fc0371f3e3352d594902bc9a98bc0f9621dc5db61"
+  },
+  "root_cause": {
+    "manifest_requirement": "Nokia*",
+    "previous_microedition_platform": "SonyEricssonW900i",
+    "game_exit_method": "com.nokia.mid.appl.spider.a.<clinit> -> a() -> System.exit(0)",
+    "original_and_rebuilt_default_exit_code": 0
+  },
+  "gui_checks": {
+    "original_nokia_main_menu": true,
+    "rebuilt_nokia_main_menu": true,
+    "rebuilt_new_game_menu": true,
+    "rebuilt_mission_spider_and_ship_rendered": true
+  },
+  "release_native_launcher": {
+    "launcher_exit_code": 0,
+    "game_startup_resources_loaded": true,
+    "microedition_platform": "Nokia 6101",
+    "game_unchanged": true,
+    "main_menu_visually_confirmed": true
+  }
+}

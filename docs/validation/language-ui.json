@@ -1,0 +1,20 @@
+{
+  "runtime": "H:\\KEmulator\\build\\language-options-fx7_dssp\\runtime",
+  "english_system_page_language_combo_opened": true,
+  "options": [
+    "default",
+    "chinese",
+    "english",
+    "russian"
+  ],
+  "chinese_selected_and_saved": true,
+  "saved_property": "InterfaceLanguage=chinese",
+  "restart_chinese_main_menu": true,
+  "restart_chinese_system_page": true,
+  "saved_selection_restored": true,
+  "english_selected_then_cancelled": true,
+  "cancel_kept_chinese_property": true,
+  "restart_required_hint_visible": true,
+  "original_device_settings_left_unchanged": true,
+  "cancel_kept_chinese_after_exit_save": true
+}

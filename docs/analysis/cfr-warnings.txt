@@ -1,0 +1,118 @@
+Summary for build\core-normalized.jar
+Decompiled with CFR 0.152
+
+
+emulator.custom.Recovered_ab8e28baa29b
+----------------------------
+
+visitTypeInsn(int java.lang.String )
+  Unable to fully structure code
+visitIntInsn(int int )
+  Unable to fully structure code
+
+
+emulator.debug.Recovered_00c4f6dde685
+----------------------------
+
+__m_a_7b622a9996ce(java.lang.String )
+  Unable to fully structure code
+
+
+emulator.graphics3D.G3DUtils
+----------------------------
+
+__m_a_24a9e9c85d51(float[] )
+  Unable to fully structure code
+
+
+emulator.graphics3D.lwjgl.Recovered_6833f7260d29
+----------------------------
+
+__m_a_81ff0461bacd(java.util.Vector java.util.Vector int )
+  Unable to fully structure code
+__m_a_60ea1445ea58(javax.microedition.m3g.CompositingMode )
+  Unable to fully structure code
+__m_a_58da8eabf13f(javax.microedition.m3g.VertexBuffer javax.microedition.m3g.IndexBuffer javax.microedition.m3g.Appearance float )
+  Unable to fully structure code
+__m_a_ab6026ac3ed4(javax.microedition.m3g.Sprite3D javax.microedition.m3g.Transform )
+  Unable to fully structure code
+
+
+emulator.graphics3D.swtgl.Recovered_a5dc6331aa43
+----------------------------
+
+__m_a_81ff0461bacd(java.util.Vector java.util.Vector int )
+  Unable to fully structure code
+__m_a_60ea1445ea58(javax.microedition.m3g.CompositingMode )
+  Unable to fully structure code
+__m_a_58da8eabf13f(javax.microedition.m3g.VertexBuffer javax.microedition.m3g.IndexBuffer javax.microedition.m3g.Appearance float )
+  Unable to fully structure code
+__m_a_ab6026ac3ed4(javax.microedition.m3g.Sprite3D javax.microedition.m3g.Transform )
+  Unable to fully structure code
+
+
+emulator.graphics3D.view.Recovered_886b34ffba2f
+----------------------------
+
+__m_a_ab6026ac3ed4(javax.microedition.m3g.Sprite3D javax.microedition.m3g.Transform )
+  Unable to fully structure code
+__m_a_60ea1445ea58(javax.microedition.m3g.CompositingMode )
+  Unable to fully structure code
+__m_a_58da8eabf13f(javax.microedition.m3g.VertexBuffer javax.microedition.m3g.IndexBuffer javax.microedition.m3g.Appearance float )
+  Unable to fully structure code
+  Could not resolve type clashes
+__m_a_81ff0461bacd(java.util.Vector java.util.Vector int )
+  Unable to fully structure code
+
+
+emulator.lcdui.Recovered_e3fb830b131a
+----------------------------
+
+__m_a_27c2fd7d917f(javax.microedition.lcdui.Graphics int int boolean int )
+  Unable to fully structure code
+
+
+emulator.ui.swt.Recovered_d5479ae594ce
+----------------------------
+
+__m_a_819a5dfc021f(org.eclipse.swt.widgets.Shell )
+  Unable to fully structure code
+
+
+emulator.ui.swt.Recovered_968bdf72847d
+----------------------------
+
+__m_a_24a796ab4c1a(float )
+  Unable to fully structure code
+__m_a_8c1bf19e7f4a(org.eclipse.swt.events.KeyEvent )
+  Unable to fully structure code
+
+
+javax.microedition.lcdui.game.Sprite
+----------------------------
+
+__m_a_7f61ff130576(int int int int )
+  Unable to fully structure code
+__m_b_7f61ff130576(int int int int )
+  Unable to fully structure code
+
+
+javax.microedition.m3g.AnimationTrack
+----------------------------
+
+checkCompatible(javax.microedition.m3g.Object3D )
+  Unable to fully structure code
+
+
+javax.microedition.m3g.Mesh
+----------------------------
+
+rayIntersect(int float[] javax.microedition.m3g.RayIntersection javax.microedition.m3g.Transform javax.microedition.m3g.VertexBuffer )
+  Unable to fully structure code
+
+
+javax.microedition.m3g.Sprite3D
+----------------------------
+
+rayIntersect(int float[] javax.microedition.m3g.RayIntersection javax.microedition.m3g.Transform )
+  Unable to fully structure code

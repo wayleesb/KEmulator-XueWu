@@ -1,0 +1,27 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.java text eol=lf
+*.cpp text eol=lf
+*.c text eol=lf
+*.txt text eol=lf
+*.asm text eol=lf
+*.inl text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.ps1 text eol=crlf
+
+# Preserve the exact bytes of the original resources and bundled dependencies.
+/resources/jar/** -text
+/resources/language/** -text
+/resources/property.txt -text
+/reference/** -text
+/vendor/** -text
+/src/native/launcher.manifest -text -whitespace
+*.jar -text
+*.exe -text
+*.dll -text
+*.ico -text
+*.bin -text

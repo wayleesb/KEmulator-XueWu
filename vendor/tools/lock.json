@@ -1,0 +1,26 @@
+{
+  "cfr-0.152.jar": {
+    "url": "https://www.benf.org/other/cfr/cfr-0.152.jar",
+    "sha256": "f686e8f3ded377d7bc87d216a90e9e9512df4156e75b06c655a16648ae8765b2"
+  },
+  "ecj-4.6.1.jar": {
+    "url": "https://archive.eclipse.org/eclipse/downloads/drops4/R-4.6.1-201609071200/ecj-4.6.1.jar",
+    "sha256": "9cddda75f4a1b4469e73f44e7b61a3e897d0f657df4797f9106ffe88c4eeade0"
+  },
+  "asm-9.7.1.jar": {
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar",
+    "sha256": "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281"
+  },
+  "asm-tree-9.7.1.jar": {
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar",
+    "sha256": "9929881f59eb6b840e86d54570c77b59ce721d104e6dfd7a40978991c2d3b41f"
+  },
+  "asm-commons-9.7.1.jar": {
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.jar",
+    "sha256": "9a579b54d292ad9be171d4313fd4739c635592c2b5ac3a459bbd1049cddec6a0"
+  },
+  "vineflower-1.9.3.jar": {
+    "url": "https://repo.maven.apache.org/maven2/org/vineflower/vineflower/1.9.3/vineflower-1.9.3.jar",
+    "sha256": "2e563300af223b04772195709539fba69237e61eba14090ee3a44e2992c41cdb"
+  }
+}

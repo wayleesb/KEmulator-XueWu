@@ -1,0 +1,15 @@
+{
+  "unloaded_status": true,
+  "keypad_opened": true,
+  "log_opened": true,
+  "help_opened": true,
+  "sms_opened": true,
+  "messages_sent": false,
+  "clean_exit_code": 0,
+  "tool_windows": [
+    "Keypad",
+    "LogFrame",
+    "About & Help",
+    "SMS Console"
+  ]
+}
